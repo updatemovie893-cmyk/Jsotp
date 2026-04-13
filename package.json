@@ -1,7 +1,6 @@
 {
   "name": "otp-telegram-bot",
   "version": "1.0.0",
-  "description": "Telegram bot for OTP testing (educational)",
   "main": "bot.js",
   "scripts": {
     "start": "node bot.js"
